@@ -6,6 +6,8 @@ import datetime
 import requests
 from config import apikey
 
+import utils.transport
+import utils.session
 def say(text):
     speaker = win32com.client.Dispatch("SAPI.SpVoice")
     speaker.Speak(text)
